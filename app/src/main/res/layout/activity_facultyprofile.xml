@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF"
+    tools:context=".FacProfileAcitivity">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="#FFF">
+
+            <ImageButton
+                android:id="@+id/back_button"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:src="@drawable/back"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.5"
+                tools:ignore="HardcodedText,TouchTargetSizeCheck" />
+
+            <TextView
+                android:id="@+id/title"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Faculty Profile"
+                android:textColor="#222"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:ignore="HardcodedText" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp">
+
+            <FrameLayout
+                android:layout_width="100dp"
+                android:layout_height="100dp">
+
+                <ImageView
+                    android:id="@+id/profile_photo"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:background="@drawable/facpro"
+                    android:contentDescription="Profile Photo"
+                    android:scaleType="centerCrop"
+                    tools:ignore="HardcodedText" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Full Name"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/full_name"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/createbg"
+                android:inputType="textPersonName"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="Dr. Mitchell Sarah"
+                android:textColor="#222"
+                android:textSize="15sp"
+                tools:ignore="Autofill,HardcodedText,LabelFor,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Designation"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/designation"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/createbg"
+                android:inputType="textCapWords"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="Associate Professor"
+                android:textColor="#222"
+                android:textSize="15sp"
+                tools:ignore="Autofill,HardcodedText,LabelFor,TouchTargetSizeCheck,VisualLintTextFieldSize,TextContrastCheck" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Department"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/department"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/createbg"
+                android:inputType="textCapWords"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="Department of Computer Science"
+                android:textColor="#222"
+                android:textSize="15sp"
+                tools:ignore="Autofill,HardcodedText,LabelFor,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="University Name"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/university"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/titlebg"
+                android:inputType="textCapWords"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="Stanford University"
+                android:textColor="#222"
+                android:textSize="15sp"
+                tools:ignore="Autofill,HardcodedText,LabelFor,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Email Address"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/createbg"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="Email Icon"
+                    android:src="@drawable/gmail"
+                    tools:ignore="HardcodedText,ImageContrastCheck" />
+
+                <EditText
+                    android:id="@+id/email"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:inputType="textEmailAddress"
+                    android:paddingStart="8dp"
+                    android:text="john.smith@email.com"
+                    android:textColor="#222"
+                    android:textSize="15sp"
+                    tools:ignore="Autofill,HardcodedText,LabelFor,RtlSymmetry,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Phone Number"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/createbg"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="Phone Icon"
+                    android:src="@drawable/phone"
+                    tools:ignore="HardcodedText,ImageContrastCheck" />
+
+                <EditText
+                    android:id="@+id/phone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:inputType="phone"
+                    android:paddingStart="8dp"
+                    android:text="+91 6300708346"
+                    android:textColor="#222"
+                    android:textSize="15sp"
+                    tools:ignore="Autofill,HardcodedText,LabelFor,RtlSymmetry,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:text="Education"
+            android:textStyle="bold"
+            android:textColor="#222"
+            android:textSize="15sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:ignore="HardcodedText" />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="8dp">
+            <TextView
+                android:text="Ph.D. in Computer Science, Stanford University"
+                android:textColor="#444"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="HardcodedText" />
+            <TextView
+                android:text="M.S. in Computer Science, MIT"
+                android:textColor="#444"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="HardcodedText" />
+            <TextView
+                android:text="B.S. in Computer Engineering, UC Berkeley"
+                android:textColor="#444"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="0dp"
+            tools:ignore="UseCompoundDrawables">
+
+            <ImageView
+                android:src="@drawable/currentcourses"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                app:tint="#222"
+                android:layout_marginEnd="4dp"
+                android:contentDescription="Current Courses Icon"
+                tools:ignore="HardcodedText" />
+            <TextView
+                android:text="Current Courses"
+                android:textStyle="bold"
+                android:textColor="#222"
+                android:textSize="15sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="HardcodedText" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="8dp">
+            <TextView
+                android:text="CS301: Advanced Algorithms"
+                android:background="@drawable/createbg"
+                android:textColor="#444"
+                android:textSize="14sp"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:layout_marginTop="4dp"
+                tools:ignore="HardcodedText,RtlSymmetry" />
+            <TextView
+                android:text="CS405: Machine Learning"
+                android:background="@drawable/createbg"
+                android:textColor="#444"
+                android:textSize="14sp"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:layout_marginTop="4dp"
+                tools:ignore="HardcodedText,RtlSymmetry" />
+        </LinearLayout>
+
+        <TextView
+            android:text="Change Password"
+            android:textStyle="bold"
+            android:textColor="#1976D2"
+            android:textSize="15sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:ignore="HardcodedText" />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Current Password"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/current_password"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/createbg"
+                android:drawableEnd="@drawable/eye"
+                android:hint="Enter current password"
+                android:inputType="textPassword"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColor="#222"
+                android:textSize="15sp"
+                tools:ignore="Autofill,HardcodedText,VisualLintTextFieldSize,TouchTargetSizeCheck,TextContrastCheck" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="New Password"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/new_password"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/createbg"
+                android:drawableEnd="@drawable/eye"
+                android:hint="Enter new password"
+                android:inputType="textPassword"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColor="#222"
+                android:textSize="15sp"
+                tools:ignore="Autofill,HardcodedText,VisualLintTextFieldSize,TextContrastCheck,TouchTargetSizeCheck" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Confirm New Password"
+                android:textColor="#888"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <EditText
+                android:id="@+id/confirm_password"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/createbg"
+                android:drawableEnd="@drawable/eye"
+                android:hint="Confirm new password"
+                android:inputType="textPassword"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColor="#222"
+                android:textSize="15sp"
+                tools:ignore="Autofill,HardcodedText,VisualLintTextFieldSize,TextContrastCheck,TouchTargetSizeCheck" />
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="8dp">
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/sign_out"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@drawable/signoutsymbol"
+            android:background="@drawable/rednewpassbg"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical|center_horizontal"
+            android:paddingStart="60dp"
+            android:paddingEnd="60dp"
+            android:text="Sign Out"
+            android:textColor="#EF4444"
+            tools:ignore="HardcodedText,VisualLintButtonSize,TextContrastCheck" />
+    </LinearLayout>
+</ScrollView>

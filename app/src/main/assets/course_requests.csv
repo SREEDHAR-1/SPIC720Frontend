@@ -1,0 +1,2 @@
+request_id,student_id,student_name,register_number,course_id,course_code,course_name,slot_selection,request_date,status
+1,1,sreedhar,192221088,1,CS101,Introduction to Computer Science,A,10-09-2025,approve

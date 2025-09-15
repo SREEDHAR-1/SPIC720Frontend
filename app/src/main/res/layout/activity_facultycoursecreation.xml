@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8"
+    tools:context=".FacCourseCreationActivity">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header_layout"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/white"
+        android:elevation="2dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/back_arrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:contentDescription="Back"
+            android:src="@drawable/back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="#333333"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:id="@+id/title_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Course Management"
+            android:textColor="#1A1A1A"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/back_arrow"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="HardcodedText" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/professor_info"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingStart="16dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp"
+        android:text="Dr. Sarah Wilson• Computer Science"
+        android:textColor="#666666"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header_layout"
+        tools:ignore="HardcodedText" />
+
+    <LinearLayout
+        android:id="@+id/tab_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:orientation="horizontal"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/professor_info">
+
+        <TextView
+            android:id="@+id/tab_create"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingBottom="8dp"
+            android:text="Create"
+            android:textColor="#007AFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:id="@+id/tab_my_courses"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingBottom="8dp"
+            android:text="My Courses"
+            android:textColor="#666666"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:id="@+id/tab_approvals"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingBottom="8dp"
+            android:text="Approvals"
+            android:textColor="#666666"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/tab_indicator"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:background="#007AFF"
+        app:layout_constraintTop_toBottomOf="@id/tab_layout"
+        app:layout_constraintWidth_percent="0.33"
+        tools:ignore="MissingConstraints" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tab_indicator">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Course Code"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                tools:ignore="HardcodedText" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:boxStrokeColor="@android:color/transparent"
+                app:boxBackgroundColor="#FFFFFF"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/course_code_edit_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/createbg"
+                    android:hint="Enter Course Code"
+                    android:inputType="textCapCharacters"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    tools:ignore="HardcodedText,VisualLintTextFieldSize,TextContrastCheck" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Course Name"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                tools:ignore="HardcodedText" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:boxStrokeColor="@android:color/transparent"
+                app:boxBackgroundColor="#FFFFFF"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/course_name_edit_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/createbg"
+                    android:hint="Enter full course name"
+                    android:inputType="textCapWords"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    tools:ignore="HardcodedText,VisualLintTextFieldSize,TextContrastCheck" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Course Type"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                tools:ignore="HardcodedText" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:boxStrokeColor="@android:color/transparent"
+                app:boxBackgroundColor="#FFFFFF"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/course_type_edit_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/createbg"
+                    android:hint="Enter course type"
+                    android:inputType="textCapWords"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    tools:ignore="HardcodedText,VisualLintTextFieldSize,TextContrastCheck" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Faculty Name"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                tools:ignore="HardcodedText" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:boxStrokeColor="@android:color/transparent"
+                app:boxBackgroundColor="#FFFFFF"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/faculty_name_edit_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/createbg"
+                    android:hint="Enter the Name"
+                    android:inputType="textPersonName|textCapWords"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    tools:ignore="HardcodedText,TextContrastCheck,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Credits"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                tools:ignore="HardcodedText" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:boxStrokeColor="@android:color/transparent"
+                app:boxBackgroundColor="#FFFFFF"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/credits_edit_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/createbg"
+                    android:hint="Enter the Credits"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    tools:ignore="HardcodedText,TextContrastCheck,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Slot Selection"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                tools:ignore="HardcodedText" />
+
+            <GridLayout
+                android:id="@+id/slot_grid_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="4"
+                android:layout_marginTop="8dp"
+                android:rowCount="2"
+                android:alignmentMode="alignMargins"
+                android:columnOrderPreserved="false">
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="A"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="B"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="C"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="D"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="E"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="F"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="G"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:text="H"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:textColor="#666666"
+                    android:backgroundTint="@android:color/white"
+                    app:strokeColor="#DDDDDD"
+                    android:layout_margin="4dp"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+            </GridLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Maximum Seats"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                tools:ignore="HardcodedText" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:boxStrokeColor="@android:color/transparent"
+                app:boxBackgroundColor="#FFFFFF"
+                app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/max_seats_edit_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/createbg"
+                    android:hint="Enter Max seats"
+                    android:inputType="number"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    tools:ignore="HardcodedText,TextContrastCheck,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="24dp"
+                android:gravity="center_horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/submit_button"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#007AFF"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:text="Submit Course"
+                    android:textColor="@android:color/white"
+                    app:cornerRadius="8dp"
+                    tools:ignore="HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/reset_button"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="@android:color/white"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:text="Reset Form"
+                    android:textColor="#007AFF"
+                    app:cornerRadius="8dp"
+                    app:strokeColor="#007AFF"
+                    app:strokeWidth="1dp"
+                    tools:ignore="HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

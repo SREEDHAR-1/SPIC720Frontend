@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sort_options">
+        <item>Due Date (Earliest First)</item>
+        <item>Due Date (Latest First)</item>
+        <item>Course Name (A-Z)</item>
+        <item>Course Name (Z-A)</item>
+        <item>Assignment Name (A-Z)</item>
+        <item>Assignment Name (Z-A)</item>
+        <item>Status</item>
+    </string-array>
+</resources>

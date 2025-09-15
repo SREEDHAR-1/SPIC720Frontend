@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "657639603405",
+    "firebase_url": "https://unihub-a2ea5-default-rtdb.firebaseio.com",
+    "project_id": "unihub-a2ea5",
+    "storage_bucket": "unihub-a2ea5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657639603405:android:b6823fac65c17f4758bd84",
+        "android_client_info": {
+          "package_name": "com.example.unihub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAMbf5V4_bQIp00P0zHT-E_pDc0dHxWmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

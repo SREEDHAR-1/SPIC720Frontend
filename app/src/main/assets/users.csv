@@ -1,0 +1,6 @@
+login_id,password,department,full_name,register_number,college_name,program,join_year,admission_date,phone number
+student1@example.com,pass123,Computer Science,John Smith,192221001,Stanford University,Bachelor of Computer Science,2021,Sep-21,
+student2@example.com,pass123,Electronics,Sarah Lee,192221002,MIT,Bachelor of Electronics,2022,Aug-22,
+student3@example.com,pass123,Physics,Michael Chen,192221003,Harvard University,Bachelor of Physics,2020,Jul-20,
+sreedhars1088.sse@saveetha.com,sreedhar,CSE,Sreedhar,192221088,University,BTECH,2022,Jul-05,6300708346
+sreedhar@gmail.com,sreedhar,CSE,S.Sreedhar,192221089,SSE,BTECH,2022,12-Jun-22,6300708345

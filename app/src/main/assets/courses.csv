@@ -1,0 +1,27 @@
+course_id,course_name,faculty_name,credits,seats,course_type,slot
+CS101,Introduction to Computer Science,Dr. Sarah Johnson,3,50,CORE,Slot A
+CS102,Data Structures and Algorithms,Dr. Michael Chen,4,45,CORE,Slot A
+CS201,Object-Oriented Programming,Dr. Emily Rodriguez,3,40,CORE,Slot A
+CS202,Database Management Systems,Dr. David Kim,4,35,CORE,Slot A
+CS301,Software Engineering,Dr. Lisa Wang,4,30,CORE,Slot A
+CS302,Computer Networks,Dr. Robert Brown,3,35,CORE,Slot B
+MATH101,Calculus I,Dr. Jennifer Taylor,4,60,CORE,Slot B
+MATH102,Calculus II,Dr. James Wilson,4,55,CORE,Slot B
+MATH201,Linear Algebra,Dr. Maria Garcia,3,50,CORE,Slot B
+MATH202,Discrete Mathematics,Dr. Kevin Lee,3,45,CORE,Slot B
+PHY101,Physics I,Dr. Amanda White,4,50,CORE,Slot C
+PHY102,Physics II,Dr. Thomas Black,4,45,CORE,Slot C
+ENG101,English Composition,Dr. Rachel Green,3,40,CORE,Slot C
+ENG102,Technical Writing,Dr. Daniel Blue,3,35,CORE,Slot C
+CS401,Machine Learning,Dr. Alex Smith,4,25,ELECTIVE,Slot C
+CS402,Artificial Intelligence,Dr. Sophia Davis,4,25,ELECTIVE,Slot D
+CS403,Web Development,Dr. Chris Johnson,3,30,ELECTIVE,Slot D
+CS404,Mobile App Development,Dr. Jessica Miller,3,30,ELECTIVE,Slot D
+CS405,Cybersecurity,Dr. Mark Wilson,4,25,ELECTIVE,Slot D
+CS406,Cloud Computing,Dr. Nicole Brown,3,30,ELECTIVE,Slot D
+MATH301,Probability and Statistics,Dr. Paul Anderson,3,40,ELECTIVE,Slot E
+MATH302,Number Theory,Dr. Sarah Thompson,3,35,ELECTIVE,Slot E
+PHY301,Quantum Physics,Dr. John Martinez,4,30,ELECTIVE,Slot E
+PHY302,Relativity,Dr. Anna Clark,4,25,ELECTIVE,Slot E
+ENG301,Creative Writing,Dr. Mike Taylor,3,30,ELECTIVE,Slot E
+ENG302,Literature Analysis,Dr. Laura Adams,3,35,ELECTIVE,Slot F

@@ -1,0 +1,40 @@
+# Branch Diff with Main Branch
+
+This file tracks differences between the current branch and the main branch.
+
+## Project: UniHub
+- **Project Type**: Android Application
+- **Language**: Kotlin
+- **Build System**: Gradle
+
+## Current Branch Status
+- **File Created**: @Branch (Diff with Main Branch)
+- **Location**: Project root directory
+- **Purpose**: Track branch differences and changes
+
+## Main Branch Comparison
+*This section will be updated as changes are made to track differences with the main branch.*
+
+### Files Modified
+- `app/src/main/AndroidManifest.xml` - Updated to set StartPageActivity as launcher
+- `app/src/main/res/values/colors.xml` - Added gray color for tagline text
+
+### Files Added
+- `@Branch (Diff with Main Branch)` - This documentation file
+- `app/src/main/res/layout/activity_start_page.xml` - Start page layout file
+- `app/src/main/java/com/example/unihub/StartPageActivity.kt` - Start page activity
+- `app/src/main/res/drawable/ic_university.xml` - University icon vector drawable
+- `app/src/main/res/drawable/button_primary.xml` - Primary button background
+- `app/src/main/res/drawable/bottom_wave_background.xml` - Bottom wave decoration
+
+### Files Removed
+- None currently tracked
+
+## Notes
+- This file serves as a reference for tracking changes between branches
+- Update this file when making significant changes to maintain clear documentation
+- Consider using version control comments for detailed change tracking
+
+---
+*Last Updated: [Current Date]*
+*Branch: [Current Branch Name]* 
